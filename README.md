@@ -1,8 +1,8 @@
-# Arduino Humidity & Temperature Sensor (Tinkercad Simulation)
+# Arduino Humidity & Temperature Sensor
 
 This project is a C++ program for an Arduino microcontroller that reads environmental data and displays it on an LCD screen. 
 
-*Note: This project was built and tested using Tinkercad's 3D circuit simulator. The logic and wiring remain identical for the physical hardware version, which requires an Arduino board, a DHT11 sensor, a 16x2 LCD screen, and a power supply.*
+*Note: This project was tested using Tinkercad's 3D circuit simulator. A real portable one was built later.*
 
 ## Tech Stack
 *   **Language:** C++
